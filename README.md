@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -73,3 +74,7 @@ export default defineConfig([
 ])
 
 ```
+=======
+# CareerPilot-AI
+AI-powered job application tracker built with React, TypeScript and Vite.
+>>>>>>> 141f8d32ede87ae1888c9f6d12ac93e6c34957ad
